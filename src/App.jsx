@@ -30,7 +30,6 @@ const projects = [
     ],
     tech: ["HTML", "CSS", "JavaScript", "Firebase", "REST APIs"],
     github: "https://github.com/gopimahesh628/scmaps2",
-
     fullDescription: "A location intelligence platform that fetches real-time weather, trending YouTube content, and local insights based on user's geolocation. Built with vanilla JavaScript and Firebase for real-time data sync."
   },
   {
@@ -44,7 +43,6 @@ const projects = [
     ],
     tech: ["Python", "TensorFlow", "Keras", "OpenCV", "NumPy", "Pandas"],
     github: "https://github.com/gopimahesh628/biscuit-classification",
-
     fullDescription: "A deep learning pipeline that detects defects in biscuits using convolutional neural networks. The model achieves high accuracy through extensive image augmentation and is deployable on edge devices for quality control."
   },
   {
@@ -58,7 +56,6 @@ const projects = [
     ],
     tech: ["Python", "Whisper", "Google Colab", "Deep Learning"],
     github: "https://github.com/gopimahesh628/sst",
-
     fullDescription: "Implementation of OpenAI's Whisper model for accurate speech-to-text transcription. Supports multiple languages and can handle noisy audio. Optimized for Google Colab with easy-to-use interface and real-time transcription capabilities."
   },
   {
@@ -72,18 +69,32 @@ const projects = [
     ],
     tech: ["Python", "Django", "Bootstrap", "SQLite", "HTML", "CSS"],
     github: "https://github.com/gopimahesh628/accd",
-
     fullDescription: "A sustainable marketplace promoting reuse of goods. Users can list, search, and buy/sell second-hand items. Features user authentication, product filtering, and a clean responsive interface using Django and Bootstrap."
+  },
+  {
+    title: "WhatsApp Bulk Blast – Automated Messaging System",
+    description: "Bulk messaging platform for WhatsApp and email with automated campaign management.",
+    highlights: [
+      "Send bulk messages via WhatsApp and email",
+      "Template management and scheduling",
+      "Contact list import/export",
+      "Delivery tracking and analytics",
+    ],
+    tech: ["Python", "Flask", "Twilio API", "SMTP", "HTML/CSS"],
+    github: "https://github.com/gopimahesh628/bulkblast",
+    fullDescription: "A comprehensive bulk messaging system that enables users to send personalized messages to thousands of contacts via WhatsApp and email. Features include message scheduling, template management, and real-time delivery status tracking."
   },
 ];
 
+// Updated skills as per your request
 const skills = {
-  languages: ["Python", "C", "JavaScript"],
-  webDev: ["React.js", "HTML", "CSS", "Bootstrap", "Django", "FastAPI", "REST APIs"],
-  aiml: ["TensorFlow", "Keras", "OpenCV", "CNN", "Whisper Model", "Computer Vision", "Face Recognition", "Speech to Text", "Image Classification"],
-  databases: ["PostgreSQL", "SQLite", "MySQL", "Firebase"],
-  tools: ["Git", "GitHub", "Docker", "VS Code", "Google Colab", "Jupyter Notebook", "Microsoft Office"],
-  softSkills: ["Communication", "Problem-Solving", "Teamwork", "Punctuality", "Quick Learner"],
+  "Programming & Web Development": ["Python", "C", "JavaScript", "React.js", "HTML", "CSS", "Bootstrap"],
+  "Backend & APIs": ["Django", "Flask", "FastAPI", "Node.js", "REST API Development & Integration"],
+  "AI / Machine Learning": ["TensorFlow", "Keras", "PyTorch", "OpenCV", "CNN", "Whisper Model", "Computer Vision", "Face Recognition", "Speech to Text", "Image Classification"],
+  "AI & Generative AI": ["LLM Integration", "Prompt Engineering", "OpenAI (ChatGPT) API", "Google Gemini API", "Vertex AI"],
+  "AI-Assisted Development Tools": ["GitHub Copilot", "Cursor AI", "Claude AI"],
+  "Databases": ["PostgreSQL", "SQLite", "MySQL", "Firebase"],
+  "Tools & Others": ["Git", "GitHub", "Docker", "VS Code", "Google Colab", "Jupyter Notebook"]
 };
 
 function SkillSection({ title, items }) {
@@ -191,13 +202,15 @@ export default function App() {
   const openModal = (project) => setSelectedProject(project);
   const closeModal = () => setSelectedProject(null);
 
+  // Order categories exactly as you provided
   const skillsOrdered = [
-    { title: "💻 Programming Languages", items: skills.languages },
-    { title: "🌐 Web Development", items: skills.webDev },
-    { title: "🤖 AI / Machine Learning", items: skills.aiml },
-    { title: "🗄️ Databases", items: skills.databases },
-    { title: "🛠️ Tools & Others", items: skills.tools },
-    { title: "🤝 Soft Skills", items: skills.softSkills },
+    { title: "💻 Programming & Web Development", items: skills["Programming & Web Development"] },
+    { title: "⚙️ Backend & APIs", items: skills["Backend & APIs"] },
+    { title: "🤖 AI / Machine Learning", items: skills["AI / Machine Learning"] },
+    { title: "🧠 AI & Generative AI", items: skills["AI & Generative AI"] },
+    { title: "🛠️ AI-Assisted Development Tools", items: skills["AI-Assisted Development Tools"] },
+    { title: "🗄️ Databases", items: skills["Databases"] },
+    { title: "🔧 Tools & Others", items: skills["Tools & Others"] },
   ];
 
   return (
@@ -209,8 +222,8 @@ export default function App() {
 
       <header className="navbar">
         <div className="nav-brand">
-          <h2>Gopi Mahesh</h2>
-          <p>AI & Full Stack Developer</p>
+          <h2>Gopi Hari Narayana Mahesh</h2>
+          <p>AI-FOCUSED FULL-STACK PRODUCT DEVELOPER</p>
         </div>
         <nav className="nav-links">
           <a href="#about">About</a>
@@ -224,13 +237,8 @@ export default function App() {
 
       <section className="hero">
         <div className="hero-left">
-          <span className="badge">
-            <span className="pulse"></span>
-            Open to internships & software roles
-          </span>
-          <h1>
-            Building smart systems with <span className="gradient-text">AI</span>{" "}
-            and full-stack development.
+          <h1 style={{ fontSize: '2.2rem' }}>
+            Full Stack Developer | React.js • Python • FastAPI | Building AI-Powered Web Applications
           </h1>
           <p>
             Computer Science undergraduate (AI & ML) and Google Hackathon finalist seeking a software development internship to apply strong project-based experience in web development, backend engineering, AI/ML applications, and data-driven solutions.
@@ -385,6 +393,7 @@ export default function App() {
         </div>
         <div className="contact-simple">
           <div className="contact-grid-simple">
+            {/* Left column: contact info */}
             <div className="contact-info">
               <h3>Get in touch</h3>
               <p>I'm actively seeking internship and full-time opportunities where I can contribute my skills in AI, full-stack development, and problem-solving.</p>
@@ -411,10 +420,22 @@ export default function App() {
                 </a>
               </div>
             </div>
+
+            {/* Right column: Hire Me (Enhanced) */}
             <div className="contact-message">
-              <h4>📬 Quick Message</h4>
-              <p>Have a project idea or opportunity?<br />Feel free to reach out via email or phone.<br />I'd love to connect and discuss!</p>
-              <a href="mailto:gopimahesh993@gmail.com" className="btn primary-btn">Send an Email →</a>
+              <h4>💼 Hire Me</h4>
+              <p>
+                I am seeking opportunities as a Software Developer or Full-Stack Intern,
+                focusing on scalable backend systems, cloud deployment, and AI product development.
+              </p>
+              <a
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn primary-btn"
+              >
+                📄 Download Resume
+              </a>
             </div>
           </div>
         </div>

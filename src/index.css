@@ -44,7 +44,7 @@ body {
   width: 100%;
   height: 100%;
   background: radial-gradient(circle at 20% 30%, rgba(79, 70, 229, 0.12), transparent 55%),
-              radial-gradient(circle at 80% 70%, rgba(6, 182, 212, 0.1), transparent 60%);
+    radial-gradient(circle at 80% 70%, rgba(6, 182, 212, 0.1), transparent 60%);
   z-index: -2;
 }
 
@@ -64,8 +64,15 @@ body {
 }
 
 @keyframes blobFloat {
-  0% { transform: translate(0, 0) scale(1); opacity: 0.4; }
-  100% { transform: translate(30px, -20px) scale(1.1); opacity: 0.7; }
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.4;
+  }
+
+  100% {
+    transform: translate(30px, -20px) scale(1.1);
+    opacity: 0.7;
+  }
 }
 
 .bg-blob-2 {
@@ -83,8 +90,15 @@ body {
 }
 
 @keyframes blobFloat2 {
-  0% { transform: translate(0, 0) scale(1); opacity: 0.3; }
-  100% { transform: translate(-20px, 30px) scale(1.15); opacity: 0.6; }
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.3;
+  }
+
+  100% {
+    transform: translate(-20px, 30px) scale(1.15);
+    opacity: 0.6;
+  }
 }
 
 .grid-pattern {
@@ -93,7 +107,7 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: 
+  background-image:
     linear-gradient(rgba(79, 70, 229, 0.03) 1px, transparent 1px),
     linear-gradient(90deg, rgba(79, 70, 229, 0.03) 1px, transparent 1px);
   background-size: 50px 50px;
@@ -205,8 +219,17 @@ body {
 }
 
 @keyframes pulseAnim {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(1.2); }
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scale(1.2);
+  }
 }
 
 .hero-left h1 {
@@ -717,7 +740,7 @@ body {
   margin-bottom: 12px;
 }
 
-.contact-info > p {
+.contact-info>p {
   color: var(--text-secondary);
   font-size: 16px;
   line-height: 1.7;
@@ -833,28 +856,31 @@ body {
   .page {
     padding: 20px 24px;
   }
-  
+
   .hero {
     grid-template-columns: 1fr;
     gap: 40px;
   }
-  
+
   .hero-left p {
     max-width: 100%;
   }
-  
+
   .about-box {
     grid-template-columns: 1fr;
     gap: 32px;
   }
-  
+
   .education-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  
+
   .contact-grid-simple {
-    grid-template-columns: 1fr;
-    gap: 32px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* Two equal columns */
+    gap: 2rem;
+    align-items: stretch;
   }
 }
 
@@ -863,7 +889,7 @@ body {
   .page {
     padding: 16px;
   }
-  
+
   .navbar {
     flex-direction: column;
     align-items: stretch;
@@ -871,193 +897,197 @@ body {
     padding: 16px 20px;
     top: 16px;
   }
-  
+
   .nav-brand {
     text-align: center;
   }
-  
+
   .nav-brand h2 {
     font-size: 22px;
   }
-  
+
   .nav-links {
     justify-content: center;
   }
-  
+
   .nav-links a {
     padding: 6px 14px;
     font-size: 13px;
   }
-  
+
   .hero-left h1 {
     font-size: 36px;
   }
-  
+
   .hero-left p {
     font-size: 15px;
   }
-  
+
   .hero-buttons .btn {
     padding: 12px 24px;
     font-size: 14px;
   }
-  
+
   .badge {
     font-size: 12px;
     padding: 6px 14px;
   }
-  
+
   .profile-card {
     padding: 24px;
   }
-  
+
   .profile-photo-wrap {
     width: 110px;
     height: 110px;
   }
-  
+
   .profile-card h3 {
     font-size: 20px;
   }
-  
+
   .contact-mini p {
     font-size: 12px;
   }
-  
+
   .section {
     padding: 50px 0 30px;
   }
-  
+
   .section-title h2 {
     font-size: 28px;
   }
-  
+
   .section-title p {
     font-size: 11px;
   }
-  
+
   .about-box {
     padding: 24px;
   }
-  
+
   .about-text p {
     font-size: 14px;
   }
-  
+
   .skills-grid {
     grid-template-columns: 1fr;
   }
-  
+
   .skill-card {
     padding: 20px;
   }
-  
+
   .project-card {
     flex-direction: column;
     align-items: flex-start;
     padding: 20px;
   }
-  
+
   .project-icon {
     font-size: 36px;
     width: auto;
   }
-  
+
   .project-content h3 {
     font-size: 20px;
   }
-  
+
   .project-description {
     font-size: 14px;
   }
-  
+
   .project-header {
     flex-direction: column;
     align-items: flex-start;
   }
-  
+
   .education-grid,
   .experience-grid {
     grid-template-columns: 1fr;
   }
-  
-  .edu-card, .exp-card {
+
+  .edu-card,
+  .exp-card {
     padding: 20px;
   }
-  
-  .edu-card h3, .exp-card h3 {
+
+  .edu-card h3,
+  .exp-card h3 {
     font-size: 16px;
   }
-  
-  .edu-card p, .exp-card p {
+
+  .edu-card p,
+  .exp-card p {
     font-size: 13px;
   }
-  
+
   .contact-simple {
     padding: 24px;
   }
-  
+
   .contact-info h3 {
     font-size: 20px;
   }
-  
-  .contact-info > p {
+
+  .contact-info>p {
     font-size: 14px;
   }
-  
+
   .contact-item {
     gap: 12px;
   }
-  
+
   .contact-icon {
     width: 38px;
     height: 38px;
     font-size: 18px;
   }
-  
-  .contact-item a, .contact-item span {
+
+  .contact-item a,
+  .contact-item span {
     font-size: 13px;
   }
-  
+
   .social-link {
     padding: 10px 20px;
     font-size: 13px;
   }
-  
+
   .contact-message {
     padding: 20px;
   }
-  
+
   .contact-message h4 {
     font-size: 18px;
   }
-  
+
   .contact-message p {
     font-size: 13px;
   }
-  
+
   .modal-content {
     padding: 20px;
   }
-  
+
   .modal-header h2 {
     font-size: 22px;
   }
-  
+
   .modal-body p {
     font-size: 14px;
   }
-  
+
   .modal-links {
     flex-direction: column;
     gap: 12px;
   }
-  
+
   .modal-link-btn {
     justify-content: center;
     padding: 10px 20px;
   }
-  
+
   .footer {
     padding: 30px 0 20px;
   }
@@ -1068,25 +1098,25 @@ body {
   .hero-left h1 {
     font-size: 28px;
   }
-  
+
   .btn {
     width: 100%;
     text-align: center;
   }
-  
+
   .hero-buttons {
     gap: 12px;
   }
-  
+
   .chip {
     padding: 5px 12px;
     font-size: 11px;
   }
-  
+
   .social-links {
     flex-direction: column;
   }
-  
+
   .social-link {
     justify-content: center;
   }
