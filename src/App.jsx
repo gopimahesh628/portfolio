@@ -421,7 +421,7 @@ export default function App() {
               </div>
             </div>
 
-            {/* Right column: Hire Me (Enhanced) */}
+            {/* Right column: Hire Me */}
             <div className="contact-message">
               <h4>💼 Hire Me</h4>
               <p>
@@ -429,7 +429,7 @@ export default function App() {
                 focusing on scalable backend systems, cloud deployment, and AI product development.
               </p>
               <a
-                href="/resume.pdf"
+                href="/GOPI%20MAHESH%20RESUME.PDF"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn primary-btn"

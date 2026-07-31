@@ -68,7 +68,6 @@ body {
     transform: translate(0, 0) scale(1);
     opacity: 0.4;
   }
-
   100% {
     transform: translate(30px, -20px) scale(1.1);
     opacity: 0.7;
@@ -94,7 +93,6 @@ body {
     transform: translate(0, 0) scale(1);
     opacity: 0.3;
   }
-
   100% {
     transform: translate(-20px, 30px) scale(1.15);
     opacity: 0.6;
@@ -219,13 +217,10 @@ body {
 }
 
 @keyframes pulseAnim {
-
-  0%,
-  100% {
+  0%, 100% {
     opacity: 1;
     transform: scale(1);
   }
-
   50% {
     opacity: 0.5;
     transform: scale(1.2);
@@ -730,17 +725,19 @@ body {
 
 .contact-grid-simple {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr 1fr;
   gap: 40px;
+  align-items: stretch;
 }
 
+/* Left column: contact info */
 .contact-info h3 {
   font-size: 24px;
   font-weight: 700;
   margin-bottom: 12px;
 }
 
-.contact-info>p {
+.contact-info > p {
   color: var(--text-secondary);
   font-size: 16px;
   line-height: 1.7;
@@ -813,11 +810,16 @@ body {
   transform: translateY(-2px);
 }
 
+/* Right column: Hire Me */
 .contact-message {
   background: rgba(0, 0, 0, 0.2);
   border-radius: 28px;
   padding: 28px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .contact-message h4 {
@@ -831,6 +833,7 @@ body {
   font-size: 15px;
   line-height: 1.6;
   margin-bottom: 20px;
+  max-width: 400px;
 }
 
 .contact-message .btn {
@@ -851,6 +854,7 @@ body {
 }
 
 /* ========== RESPONSIVE DESIGN ========== */
+
 /* Tablet */
 @media (max-width: 1024px) {
   .page {
@@ -876,11 +880,8 @@ body {
   }
 
   .contact-grid-simple {
-    display: grid;
     grid-template-columns: 1fr 1fr;
-    /* Two equal columns */
     gap: 2rem;
-    align-items: stretch;
   }
 }
 
@@ -1022,15 +1023,21 @@ body {
     font-size: 13px;
   }
 
+  /* CONTACT - Stack on mobile */
   .contact-simple {
     padding: 24px;
+  }
+
+  .contact-grid-simple {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
 
   .contact-info h3 {
     font-size: 20px;
   }
 
-  .contact-info>p {
+  .contact-info > p {
     font-size: 14px;
   }
 
